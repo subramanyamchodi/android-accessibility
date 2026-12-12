@@ -11,6 +11,14 @@ It executes deterministic checks across all **16 Deque Axe DevTools Android & WC
 
 ---
 
+## 🎥 Live Demo Video
+
+https://github.com/user-attachments/assets/YOUR_VIDEO_ID_HERE.mp4
+
+> **Watch in Action:** Automated real-time accessibility auditing, screenshot annotation with issue badges, and instant Jetpack Compose remediation generation powered by AI over MCP.
+
+---
+
 ## 🌟 Key Features
 
 - **🌲 Hierarchical Semantics Tree Parser:** Parses XML hierarchy recursively, filters system chrome (`com.android.systemui`), and computes bottom-up accessible names (`mergeDescendants = true`).
