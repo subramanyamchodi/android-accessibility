@@ -13,7 +13,7 @@ It executes deterministic checks across all **16 Deque Axe DevTools Android & WC
 
 ## 🎥 Live Demo Video
 
-https://github.com/subramanyamchodi/android-accessibility/raw/main/demo.mp4
+![Android & Jetpack Compose Accessibility MCP Demo](./demo.gif)
 
 > **Watch in Action:** Automated real-time accessibility auditing, screenshot annotation with issue badges, and instant Jetpack Compose remediation generation powered by AI over MCP.
 
